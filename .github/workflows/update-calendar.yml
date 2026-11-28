@@ -44,10 +44,11 @@ jobs:
       - name: Generate Apple Calendar
         run: python calendar_generator.py
 
-      - name: Commit updated schedule
+      - name: Commit diagnostics and calendar
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/games.json data/raw_schedule.txt docs/ducks.ics
+          git add data/games.json data/raw_schedule.txt data/error.txt data/debug_page.html docs/ducks.ics
           git diff --cached --quiet || git commit -m "Update Ducks DMHL calendar"
           git push
