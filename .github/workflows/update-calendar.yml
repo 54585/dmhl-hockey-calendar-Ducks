@@ -68,6 +68,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/games.json data/raw_schedule.txt data/error.txt data/debug_page.html docs/ducks.ics
+          git add -A
           git diff --cached --quiet || git commit -m "Update Ducks DMHL calendar"
           git push
