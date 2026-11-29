@@ -1,18 +1,5 @@
 Skip to content
 Use your left and right arrow keys to move from game to game. Press enter to open the game menu.
-WED
-NOV
-25
-Chiefs
-7
-Finishers
-8
-FINAL
-Wizards
-10
-Rockets
-3
-FINAL
 THU
 NOV
 26
@@ -63,11 +50,15 @@ SAT
 NOV
 28
 Tropics
+2
 Raccoons
-6:00PM
+2
+FINAL
 Gents
+0
 Schooners
-7:00PM
+0
+1ST
 Team China
 Camels
 8:00PM
@@ -95,11 +86,11 @@ NOV
 4 Lines
 Pucks Deep
 8:00PM
-Pandas
-Tanks
-9:00PM
 Zynboni
 Wolfpack
+9:00PM
+Pandas
+Tanks
 9:00PM
 Dukes
 Hawdogs
@@ -131,6 +122,15 @@ Ducks
 No Doughty's
 Beef
 10:30PM
+Rock
+Cenas
+11:00PM
+WED
+DEC
+2
+Legs
+Earthers
+6:00PM
 opens in new window
 HOME
 REGISTER keyboard_arrow_down
@@ -202,7 +202,7 @@ Toronto Tropics
 Toronto Raccoons
 	
 T/F High C'
-		Sat Nov 28	6:00PM	Preview	St. Mikes Arena		RS
+	2 - 2	Sat Nov 28	6:00PM	Final	St. Mikes Arena		RS
 11	
 The Gents vs Schooners on 2026-11-28 at 19:00
 The Gents
@@ -210,7 +210,7 @@ The Gents
 Schooners
 	
 T/F High C'
-		Sat Nov 28	7:00PM	Preview	St. Mikes Arena		RS
+		Sat Nov 28	7:00PM	In Progress	St. Mikes Arena		RS
 11	
 Team China vs Flying Camels on 2026-11-28 at 20:00
 Team China
