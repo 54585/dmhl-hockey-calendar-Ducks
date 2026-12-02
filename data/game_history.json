@@ -4,18 +4,20 @@
     "232eed900cad25b80fa7": {
       "team": "Micro Ducks",
       "opponent": "Tail Chase Inc.",
+      "location": "Mattamy Athletic C",
       "date": "2026-12-01",
       "time": "22:00",
       "first_seen": "2026-11-29T15:39:01.260282-05:00",
-      "last_seen": "2026-11-30T20:03:45.734849-05:00"
+      "last_seen": "2026-12-01T19:14:55.398209-05:00"
     },
     "b22b5afb9c8e175bdea6": {
       "team": "Micro Ducks",
       "opponent": "Flying Pigs",
+      "location": "St. Mikes Arena",
       "date": "2026-12-14",
       "time": "22:30",
       "first_seen": "2026-11-30T20:03:45.734849-05:00",
-      "last_seen": "2026-11-30T20:03:45.734849-05:00"
+      "last_seen": "2026-12-01T19:14:55.398209-05:00"
     }
   }
 }
