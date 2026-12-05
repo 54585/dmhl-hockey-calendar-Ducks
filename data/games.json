@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T15:19:37.344914-05:00",
+  "checked_at": "2026-12-05T14:52:36.105818-05:00",
   "team": "Micro Ducks",
   "games": [
     {
@@ -11,7 +11,7 @@
       "location": "St. Mikes Arena",
       "source_text": "Mon Dec 14 10:00PM Preview St. Mikes Arena RS | 14 | Flying Pigs vs Micro Ducks on 2026-12-14 at 22:30 | Flying Pigs | vs | Micro Ducks | Tues Low B' | Mon Dec 14 10:30PM Preview Upper Canada Colle RS | Tue Dec 15 | 14 | Sgt. Rock vs Beef on 2026-12-15 at 20:00",
       "first_seen": "2026-11-30T20:03:45.734849-05:00",
-      "last_seen": "2026-12-04T15:19:37.344914-05:00"
+      "last_seen": "2026-12-05T14:52:36.105818-05:00"
     },
     {
       "game_id": "1037a468d8ce325fe99f",
@@ -22,7 +22,7 @@
       "location": "Mattamy Athletic C",
       "source_text": "Tue Dec 22 10:00PM Preview Mattamy Athletic C RS | 15 | John Cenas vs Micro Ducks on 2026-12-22 at 22:30 | John Cenas | vs | Micro Ducks | Tues Low B' | Tue Dec 22 10:30PM Preview Upper Canada Colle RS | 15 | Flying Pigs vs Old Stars on 2026-12-22 at 23:00 | Flying Pigs",
       "first_seen": "2026-12-04T15:19:37.344914-05:00",
-      "last_seen": "2026-12-04T15:19:37.344914-05:00"
+      "last_seen": "2026-12-05T14:52:36.105818-05:00"
     }
   ]
 }
