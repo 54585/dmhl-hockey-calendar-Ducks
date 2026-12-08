@@ -15,6 +15,12 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-micro-ducks
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -51,3 +57,18 @@ jobs:
           git add -A data docs
           git diff --cached --quiet || git commit -m "Update Micro Ducks DMHL calendar"
           git push
+
+      - name: Configure GitHub Pages
+        if: success()
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        if: success()
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./docs
+
+      - name: Deploy GitHub Pages
+        if: success()
+        id: deployment
+        uses: actions/deploy-pages@v4
