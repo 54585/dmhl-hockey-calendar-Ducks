@@ -59,15 +59,6 @@ def parse_explicit_game_time(text):
         return None, None
     return m.group(1), f"{int(m.group(2)):02d}:{int(m.group(3)):02d}"
 
-def parse_location(text):
-    for part in [x.strip() for x in text.split("|") if x.strip()]:
-        m = re.search(r"\bPreview\s+(.+?)(?:\s+RS)?$", part, re.I)
-        if m:
-            value = normalize_text(m.group(1))
-            if value and value.lower() not in {"preview"}:
-                return value
-    return None
-
 def parse_opponent(text):
     t=normalize_text(text); team=re.escape(TEAM)
     m=re.search(rf"\b([^|]+?)\s+vs\s+{team}\b",t,re.I)
@@ -106,6 +97,17 @@ async def collect():
                 h=await page.evaluate("document.body.scrollHeight")
                 stable=stable+1 if h==last else 0; last=h
                 if stable>=5: break
+            venues_by_label = await page.locator("tr[aria-labelledby]").evaluate_all(r"""
+                rows => Object.fromEntries(rows.flatMap(row => {
+                    const labelId = row.getAttribute("aria-labelledby");
+                    const label = row.querySelector(`#${CSS.escape(labelId)}`);
+                    const actions = row.querySelector("td.actions");
+                    const venue = actions?.nextElementSibling;
+                    return labelId.startsWith("g-") && label && venue
+                        ? [[label.textContent.trim().replace(/\\s+/g, " "), venue.textContent.trim()]]
+                        : [];
+                }))
+            """)
             body=await page.locator("body").inner_text()
             RAW.parent.mkdir(parents=True,exist_ok=True); RAW.write_text(body,encoding="utf-8")
             DEBUG.write_text(await page.content(),encoding="utf-8")
@@ -127,8 +129,8 @@ async def collect():
         tm=parse_time(window)
         tv=explicit_time or (f"{tm[0]:02d}:{tm[1]:02d}" if tm else None)
         opp=parse_opponent(window)
-        location=parse_location(window)
         hint=next((x for x in window_lines if TEAM.lower() in x.lower()),window[:200])
+        location = normalize_text(venues_by_label.get(hint)) or None
         for d in dates:
             date=d.strftime("%Y-%m-%d")
             gid=make_game_id(TEAM,opp,hint,date,tv)
