@@ -3,16 +3,6 @@ Use your left and right arrow keys to move from game to game. Press enter to ope
 SUN
 DEC
 6
-CoreFX
-7
-Drill N Fill
-3
-FINAL
-Dusters
-1
-Petes
-1
-FINAL
 AC
 6
 Angels
@@ -59,12 +49,16 @@ FINAL
 TUE
 DEC
 8
-Kraken Beers
-Defenders
-10:30PM
 McLarens
+3
 Aces
-10:30PM
+0
+2ND
+Kraken Beers
+2
+Defenders
+2
+2ND
 WED
 DEC
 9
@@ -131,6 +125,12 @@ Hurricanes
 Surprise
 Sharks
 7:00PM
+AC
+Dusters
+8:00PM
+Slappers
+Petes
+9:00PM
 opens in new window
 HOME
 REGISTER keyboard_arrow_down
@@ -196,21 +196,21 @@ FALL-WINTER 2026-27
 #	Home	vs	Away	Division	Score	Date	Time	Actions	Facility	Rink	GT
 Tue Dec 8
 13	
-Kraken Beers vs Registered Net Defenders on 2026-12-08 at 22:30
-Kraken Beers
-	vs	
-Registered Net Defenders
-	
-Tues High C'
-		Tue Dec 8	10:30PM	Preview	Upper Canada Colle		RS
-13	
 Fraser McLarens vs Cornwall Aces on 2026-12-08 at 22:30
 Fraser McLarens
 	vs	
 Cornwall Aces
 	
 Tues High C'
-		Tue Dec 8	10:30PM	Preview	North Toronto Aren		RS
+		Tue Dec 8	10:30PM	In Progress	North Toronto Aren		RS
+13	
+Kraken Beers vs Registered Net Defenders on 2026-12-08 at 22:30
+Kraken Beers
+	vs	
+Registered Net Defenders
+	
+Tues High C'
+		Tue Dec 8	10:30PM	In Progress	Upper Canada Colle		RS
 Wed Dec 9
 13	
 Dukes of Gellington vs Scrambled Legs on 2026-12-09 at 19:00
