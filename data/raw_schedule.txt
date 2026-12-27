@@ -3,21 +3,6 @@ Use your left and right arrow keys to move from game to game. Press enter to ope
 TUE
 DEC
 22
-Sweatpants
-5
-Defenders
-2
-FINAL
-Tail Chase
-6
-Pigs
-5
-FINAL
-Old Stars
-8
-Beef
-3
-FINAL
 Chiefs
 0
 Warriors
@@ -59,22 +44,28 @@ FORFEIT
 SUN
 DEC
 27
-Raccoons
+Cataracts
+0
 Schooners
-10:30AM
+0
+FINAL
 Black Ice
+0
 Tappers
-11:30AM
+1
+FORFEIT
 Nordiques
+0
 Quail
-12:30PM
+1
+1ST
 Tropics
 Hoggs
 1:30PM
 Trashers
 Team China
 9:00PM
-Gents
+Raccoons
 Cataracts
 10:00PM
 MON
@@ -125,6 +116,18 @@ Beef
 No Doughty's
 Sweatpants
 11:00PM
+WED
+DEC
+30
+Sahara
+Hawdogs
+6:00PM
+Wolfpack
+Rockets
+7:00PM
+Earthers
+Pucks Deep
+8:00PM
 opens in new window
 HOME
 REGISTER keyboard_arrow_down
@@ -190,13 +193,13 @@ FALL-WINTER 2026-27
 #	Home	vs	Away	Division	Score	Date	Time	Actions	Facility	Rink	GT
 Sun Dec 27
 15	
-Toronto Raccoons vs Schooners on 2026-12-27 at 10:30
-Toronto Raccoons
+Grand Falls Cataracts vs Schooners on 2026-12-27 at 10:30
+Grand Falls Cataracts
 	vs	
 Schooners
 	
 T/F High C'
-		Sun Dec 27	10:30AM	Preview	Upper Canada Colle		RS
+	0 - 0	Sun Dec 27	10:30AM	Final	Upper Canada Colle		RS
 15	
 Black Ice vs Timber Tappers on 2026-12-27 at 11:30
 Black Ice
@@ -204,7 +207,7 @@ Black Ice
 Timber Tappers
 	
 T/F High C'
-		Sun Dec 27	11:30AM	Preview	Upper Canada Colle		RS
+	0 - 1	Sun Dec 27	11:30AM	Forfeit	Upper Canada Colle		RS
 15	
 Nordiques vs Fighting Quail on 2026-12-27 at 12:30
 Nordiques
@@ -212,7 +215,7 @@ Nordiques
 Fighting Quail
 	
 T/F High C'
-		Sun Dec 27	12:30PM	Preview	Upper Canada Colle		RS
+		Sun Dec 27	12:30PM	In Progress	Upper Canada Colle		RS
 15	
 Toronto Tropics vs Boss Hoggs on 2026-12-27 at 13:30
 Toronto Tropics
@@ -232,8 +235,8 @@ W Mid C'
 		Sun Dec 27	9:00PM	Preview	Mattamy Athletic C		RS
 Cross Over Game
 15	
-The Gents vs Grand Falls Cataracts on 2026-12-27 at 22:00
-The Gents
+Toronto Raccoons vs Grand Falls Cataracts on 2026-12-27 at 22:00
+Toronto Raccoons
 	vs	
 Grand Falls Cataracts
 	
